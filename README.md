@@ -3,7 +3,7 @@
 # STM32 面包板流水灯项目 (STM32 LED Chaser)
 
 基于 **STM32F103C8T6 (BluePill)** 最小系统板与 **Arduino IDE** 实现的嵌入式硬件入门项目。通过循环控制 `PA0`、`PA1`、`PA2` 三个 GPIO 引脚的高低电平翻转（间隔 200ms），实现面包板上绿、白、红三颗 LED 灯的流水闪烁效果。
-
+![流水灯实物演示](./stm32-led-chaser/waterled%20image.jpg)
 ## 效果演示
 ![流水灯实物演示](./waterled%20image.jpg)
 
